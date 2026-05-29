@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Professionnel | IA & Développement Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><span class="accent">P. Adams</span></a>
+            <button class="nav-toggle" aria-label="Ouvrir le menu"><i class="fa-solid fa-bars"></i></button>
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link">À propos</a>
+                <a href="#projects" class="nav-link">Projets</a>
+                <a href="#skills" class="nav-link">Compétences</a>
+                <a href="#contact" class="nav-link btn-nav">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero reveal" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Je suis <span class="accent">Pharel Adams</span>, Développeur en devenir passionné par le web et le design !</h1>
+                <p class="hero-subtitle">Conception d'interfaces modernes, d'architectures de bases de données et d'outils d'analyse de données performants.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Voir mes projets <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="tech-stack-illustration">
+                    <div class="blob"></div>
+                    <div class="code-card html-card">&lt;HTML&gt;</div>
+                    <div class="code-card css-card">CSS{ }</div>
+                    <div class="code-card js-card">JS( )</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about reveal" id="about">
+        <div class="section-container">
+            <h2 class="section-title">À propos</h2>
+            <div class="about-grid">
+                <div class="about-avatar-zone">
+                   <div class="avatar-wrapper">
+                     <img src="images/IMG-20251230-WA0058.jpg" alt="Pharel Adams" class="avatar-img">
+                </div>
+                </div>
+                <div class="about-text-zone">
+                    <p class="bio-text">
+                        Je m'appelle <strong>Pharel Adams</strong>, passionné par la création de sites web modernes et interactifs. Actuellement étudiant en développement web, je cherche constamment à améliorer mes compétences en JavaScript, HTML, CSS et architectures logicielles.
+                    </p>
+                    <p class="bio-text">
+                        J'adore transformer mes idées en projets concrets, relever des défis techniques complexes, et expérimenter avec les nouvelles technologies pour concevoir des applications web intuitives et optimisées.
+                    </p>
+                    <a href="#" class="btn btn-secondary" download><i class="fa-solid fa-download"></i> Télécharger mon CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects reveal" id="projects">
+        <div class="section-container">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card">
+                    <div class="project-badge">Football Analytics</div>
+                    <div class="project-content">
+                        <h3>TactiquePro v3.0</h3>
+                        <p>Application avancée de visualisation tactique et d'analyse de données de match, intégrant des calculs de centralité réseau.</p>
+                        <div class="project-tags">
+                            <span>#python</span>
+                            <span>#customtkinter</span>
+                            <span>#networkx</span>
+                        </div>
+                        <a href="#" class="project-link">Voir <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-badge">Enterprise Software</div>
+                    <div class="project-content">
+                        <h3>Gestion Téléphonie</h3>
+                        <p>Logiciel professionnel de gestion de parc de téléphonie équipé d'un dashboard moderne et d'un installateur automatisé desktop.</p>
+                        <div class="project-tags">
+                            <span>#mysql</span>
+                            <span>#sqlite</span>
+                            <span>#supabase</span>
+                        </div>
+                        <a href="#" class="project-link">Voir <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-badge">Interactive Web</div>
+                    <div class="project-content">
+                        <h3>Mini-jeu JavaScript</h3>
+                        <p>Un mini-jeu interactif complet développé nativement en JavaScript exploitant intensément la manipulation et les événements du DOM.</p>
+                        <div class="project-tags">
+                            <span>#html</span>
+                            <span>#css</span>
+                            <span>#js</span>
+                        </div>
+                        <a href="#" class="project-link">Voir <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="skills reveal" id="skills">
+        <div class="section-container">
+            <h2 class="section-title">Mes Compétences</h2>
+            <div class="skills-grid">
+                
+                <div class="skills-category">
+                    <div class="category-header">
+                        <i class="fa-solid fa-code accent"></i>
+                        <h3>Hard Skills</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML5 / CSS</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript (ES6+)</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 75%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL (MySQL, Supabase)</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <div class="category-header">
+                        <i class="fa-solid fa-lightbulb accent"></i>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Gestion de projet & Sprint</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Résolution de problèmes complexes</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 92%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Adaptabilité & Autonomie</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Esprit d'équipe & Entraide</span>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="contact reveal" id="contact">
+        <div class="section-container form-container-box">
+            <div class="contact-header">
+                <h2>Vous avez un projet en tête ?</h2>
+                <p>N'hésitez pas à me contacter. Réponse garantie sous 24 heures.</p>
+            </div>
+            
+            <form id="portfolio-contact-form" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstname">Votre prénom</label>
+                        <input type="text" id="firstname" name="firstname" required placeholder="John">
+                    </div>
+                    <div class="form-group">
+                        <label for="lastname">Votre nom</label>
+                        <input type="text" id="lastname" name="lastname" required placeholder="Doe">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Votre sujet</label>
+                    <input type="text" id="subject" name="subject" required placeholder="Proposition d'alternance / Collaboration sur un projet">
+                </div>
+                <div class="form-group">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Expliquez-moi votre besoin en quelques lignes..."></textarea>
+                </div>
+                
+                <div id="form-feedback" class="form-feedback hidden"></div>
+
+                <button type="submit" class="btn btn-submit" id="btn-submit">
+                    <span>Envoyer</span> <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer reveal">
+        <div class="footer-container">
+            <p class="footer-design">Designed by <span class="accent">P. Adams</span> with HTML, CSS & JS</p>
+            <p class="footer-copy">&copy; Tous droits réservés - <span id="current-year">2026</span></p>
+        </div>
+    </footer>
+
+    <a href="#home" class="back-to-top" aria-label="Retour en haut"><i class="fa-solid fa-chevron-up"></i></a>
+    <script src="app.js"></script>
+</body>
+</html>
